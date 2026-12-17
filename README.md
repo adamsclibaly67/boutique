@@ -7,7 +7,7 @@ Elle consomme l'API REST publique `https://fakestoreapi.com/products` avec une a
 
 ## Informations Étudiant (Rendu TD)
 
-- **Nom & Prénoms :** Coulibaly Katie Adam's & Berete Moustapha
+- **Nom & Prénoms :** Coulibaly Katie Adam's, Ballo Lou Esther & Berete Moustapha
 - **Filière & Groupe :** Licence 3 MIAGE — Groupe 1
 - **Lien GitHub :** https://github.com/adamsclibaly67/boutique
 - **Contact enseignant :** `r4gamia@gmail.com`
